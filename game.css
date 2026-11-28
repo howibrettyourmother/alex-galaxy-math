@@ -102,3 +102,49 @@ button{font-family:inherit;color:#fff;border:0;cursor:pointer;touch-action:manip
 #ladder .rk.on{color:#1a1030;background:linear-gradient(#ffe36a,#ffb02a);transform:scale(1.12);box-shadow:0 0 12px #ffcf4a}
 #ladder .db{width:100%;text-align:center;color:#c9a8ff;font-weight:800;font-size:14px;margin-top:4px}
 @media (max-height:500px){#ladder{margin-top:4px;gap:3px}#ladder .rk{font-size:10px;padding:2px 5px}#ladder .rk small{display:none}.big{margin-top:6px}}
+
+/* ===== v1.6 glow-up: candy buttons, eased transitions, results ===== */
+.big,.k,.ib,.x,.pb{position:relative;overflow:hidden;isolation:isolate;transition:transform .12s cubic-bezier(.3,1.6,.5,1),box-shadow .12s,filter .12s}
+.big::before,.k::before,.ib::before,.x::before,.pb::before{content:"";position:absolute;left:5%;right:5%;top:3%;height:44%;border-radius:inherit;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.06));z-index:-1;pointer-events:none}
+.big,.k{text-shadow:0 2px 0 rgba(0,0,0,.28);border:2px solid rgba(255,255,255,.28);border-bottom-color:rgba(0,0,0,.2)}
+.big{border-radius:26px}
+.big:active,.k:active,.k.pr,.ib:active,.x:active{transform:translateY(4px) scale(1.03,.95)}
+.k{box-shadow:0 5px 0 #141c55,0 8px 14px rgba(0,0,20,.4)}
+.k.go{box-shadow:0 5px 0 #0b6038,0 8px 14px rgba(0,0,20,.4)}
+.ib{background:linear-gradient(#4f6cd6,#2a3a96);border-color:rgba(255,255,255,.35);box-shadow:0 3px 0 #141c55}
+.x{background:linear-gradient(#ff7a8a,#d8344f);border:2px solid rgba(255,255,255,.35);box-shadow:0 4px 0 #7a1226;text-shadow:0 2px 0 rgba(0,0,0,.3)}
+.chip{background:linear-gradient(rgba(60,80,170,.78),rgba(18,26,70,.82));box-shadow:0 2px 8px rgba(0,0,20,.4),inset 0 1px 0 rgba(255,255,255,.25)}
+#fuel{background:linear-gradient(90deg,#29e7ff,#7b5cff,#ff4fd8);box-shadow:inset 0 5px 0 rgba(255,255,255,.3);transition:width .5s cubic-bezier(.3,1.4,.5,1)}
+#card{backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);box-shadow:0 0 30px rgba(80,120,255,.35),inset 0 2px 0 rgba(255,255,255,.12)}
+#ansBox{box-shadow:inset 0 3px 8px rgba(0,0,0,.5)}
+@keyframes qIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+#qtext,#qvis{animation:qIn .35s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes ovIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{0%{opacity:0;transform:scale(.88) translateY(14px)}60%{opacity:1;transform:scale(1.03)}100%{transform:none}}
+.ov:not(.hide){animation:ovIn .25s ease-out}
+.ov:not(.hide)>*{animation:popIn .4s cubic-bezier(.2,.9,.3,1.1) both}
+#fb:not(.hide){animation:ovIn .25s ease-out}
+#fb:not(.hide)>*{animation:popIn .4s cubic-bezier(.2,.9,.3,1.1) both}
+#factCard{animation:popIn .45s cubic-bezier(.2,.9,.3,1.15) both}
+#fb .rh{font-size:36px;text-shadow:0 0 18px rgba(255,160,0,.6),0 3px 0 #7a2b00}
+.rstars{display:flex;gap:6px;margin:6px 0 2px}
+.rs{font-size:76px;line-height:1;color:rgba(255,255,255,.18);opacity:.5}
+.rs.on{animation:starPop .6s cubic-bezier(.2,1.6,.4,1) both;color:#ffd23a;text-shadow:0 0 22px #ff9d00,0 4px 0 #a15a00;-webkit-text-stroke:2px #fff2a8}
+.rs:not(.on){-webkit-text-stroke:2px rgba(255,255,255,.25)}
+@keyframes starPop{0%{transform:scale(0) rotate(-120deg);opacity:0}70%{transform:scale(1.35) rotate(12deg);opacity:1}100%{transform:scale(1) rotate(0);opacity:1}}
+#fb .rbig{font-size:30px}#fb .rbig b{font-size:60px;color:#7fe8ff;text-shadow:0 0 18px #29e7ff;display:inline-block;min-width:1.2em}
+#fb .rnew{color:#ffe066;font-size:24px;font-weight:900;animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.bst{position:fixed;z-index:60;font-style:normal;font-size:22px;pointer-events:none;text-shadow:0 0 8px #ffb000}
+.pl.art{background:none}
+.pl.art img{display:block}
+.pl.rnd{overflow:hidden;border-radius:50%}
+.pl.rnd img{width:100%;height:100%;object-fit:cover}
+.pl.star{background:#000}
+.pl.star img{width:172%;height:172%;margin:-36% 0 0 -36%;mix-blend-mode:screen}
+.pl img.sat{position:absolute;width:165%;left:-32%;top:50%;-webkit-transform:translateY(-50%);transform:translateY(-50%)}
+.pl img.rk{width:100%;height:auto;position:absolute;left:0;top:50%;-webkit-transform:translateY(-50%) rotate(-12deg);transform:translateY(-50%) rotate(-12deg)}
+.node{transition:transform .15s cubic-bezier(.3,1.6,.5,1)}
+.node:active{transform:scale(1.08)}
+#banner{transition:opacity .25s,transform .45s cubic-bezier(.2,1.6,.4,1)}
+#factCard .pl.satw{margin-left:26px;margin-right:36px}

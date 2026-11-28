@@ -35,3 +35,6 @@ Word-problem space numbers (level 11): 6 crewed Apollo landings × 2 moonwalkers
 ## New in 1.1 (Oct 2026)
 - 🔊 **Questions are read aloud** in a natural recorded voice (Piper "ryan" clips in `voice/`, stitched from phrase + number clips by `voice.js`). Nothing is read automatically; tap 🔊 to hear a question. Regenerate with `bash src/genvoice.sh` after editing questions in `skills.js`.
 - 🦖✈️💥 **Dinos, jets and bigger explosions:** T. rex and fighter-jet targets show up on every planet, kills now blow up with shockwave rings, debris and a bigger shake, a wingman jet strafes the target every 3-answer streak, and new T. rex / jet / KABOOM word problems at levels 7, 11, 15 and 22.
+
+## Glow-up (v1.6)
+Visual-only refresh (math content, saves and hitboxes unchanged): AI-generated photo space backgrounds per destination with drifting parallax, kawaii sprites (ship, rock, UFO, jet, T. rex, comet), photo planets/stars, candy-gloss buttons, eased transitions, squash-and-stretch, star-sparkle bursts, extra synth SFX, and a 3-star Blitz results screen. Art lives in art/ (webp); sources in src/.
