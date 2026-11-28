@@ -38,7 +38,7 @@ AG.hide=hide;AG.show=show})();</script>
 <meta name="description" content="Pilot a starship, blast asteroids with math, warp to real planets and stars, and collect space facts.">
 <meta property="og:title" content="Alex's Galaxy Math 🚀"><meta property="og:image" content="https://howibrettyourmother.github.io/alex-galaxy-math/og.png">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="game.css?v=1.6.0">
+<link rel="stylesheet" href="game.css?v=1.6.1">
 </head><body>
 <canvas id="sky"></canvas>
 <div id="hud" class="hide"><span class="chip" id="rank"></span><div id="fuelWrap"><div id="fuel"></div><span>WARP FUEL</span></div><span class="chip" id="streak"></span><span class="chip hide" id="timer"></span><span class="sp"></span><button class="ib" id="hMap" aria-label="map">🗺️</button><button class="ib" id="hLog" aria-label="logbook">📖</button><button class="ib" id="hMute" aria-label="sound on or off">🔊</button><button class="ib" id="hBack" aria-label="pause">⏸</button><button class="ib" id="gear" aria-label="parent">⚙️</button></div>
@@ -55,8 +55,8 @@ AG.hide=hide;AG.show=show})();</script>
 <div id="fact" class="ov hide" style="z-index:25"><div id="factCard"></div></div>
 <div id="gate" class="hide">Grown-ups: keep holding…<div id="gateBar"><div></div></div></div>
 <div id="banner"></div>
-<script src="data.js?v=1.5.0"></script><script src="skills.js?v=1.5.0"></script><script src="voice.js?v=1.5.0"></script><script src="fx.js?v=1.6.0"></script><script src="game.js?v=20261127glow"></script>
-<script>/*bgm*/window.BGM_CFG={"id":"alex-galaxy-math","base":"music/","v":"20261122bgm","intro":"intro","tracks":{"title":[109.090909, 1],"explore":[115.2, 1]},"map":{},"pos":"left:10px;top:58px","oneshot":"warp","poll":function(){var t=document.getElementById('title'),m=window.__M,w=!!(m&&m.FX&&m.FX.warping),G=window.__bgmW||(window.__bgmW={on:false,n:0});if(w&&!G.on)G.n++;G.on=w;return{muted:!!(window.__agmMuted||window.__agmPaused),area:(t&&!/\bhide\b/.test(t.className))?'title':'explore',oneshot:G.n?('w'+G.n):'',speaking:!!(window.__vSpk&&window.__vSpk())}}};</script><script src="music/bgm.js?v=20261122bgm" defer></script>
+<script src="data.js?v=1.5.0"></script><script src="skills.js?v=1.5.0"></script><script src="voice.js?v=1.5.0"></script><script src="fx.js?v=1.6.1"></script><script src="game.js?v=20261127glow"></script>
+<script>/*bgm*/window.BGM_CFG={"vol":0.4,"gain":{"title":8.1,"explore":8.0,"intro":-0.0},"id":"alex-galaxy-math","base":"music/","v":"20261128audio","intro":"intro","tracks":{"title":[109.090909, 1],"explore":[115.2, 1]},"map":{},"pos":"left:10px;top:58px","oneshot":"warp","poll":function(){var t=document.getElementById('title'),m=window.__M,w=!!(m&&m.FX&&m.FX.warping),G=window.__bgmW||(window.__bgmW={on:false,n:0});if(w&&!G.on)G.n++;G.on=w;return{muted:!!(window.__agmMuted||window.__agmPaused),area:(t&&!/\bhide\b/.test(t.className))?'title':'explore',oneshot:G.n?('w'+G.n):'',speaking:!!(window.__vSpk&&window.__vSpk())}}};</script><script src="music/bgm.js?v=20261128audio" defer></script>
 <script>/*sw-reload*/(function(){if(!('serviceWorker' in navigator))return;var sw=navigator.serviceWorker,had=!!sw.controller,done=false;
 sw.addEventListener('controllerchange',function(){if(!had){had=true;return}if(done)return;done=true;try{if(sessionStorage.swReloaded&&Date.now()-sessionStorage.swReloaded<10000)return;sessionStorage.swReloaded=Date.now()}catch(e){}location.reload()});
 function up(){if(sw.getRegistration)sw.getRegistration().then(function(g){if(g)g.update()}).catch(function(){})}
